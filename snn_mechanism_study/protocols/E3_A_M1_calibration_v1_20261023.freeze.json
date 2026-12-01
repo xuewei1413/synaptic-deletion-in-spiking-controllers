@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-10-23T09:10:05.264832+00:00",
+  "artifacts_sha256": {
+    "snn_mechanism_study/protocols/E3_A_M1_calibration_v1_20261023.md": "6f5d5a33b8743fcd090fbc9c1a8c52154bb42a952b094b1a108e1220e0007115",
+    "snn_mechanism_study/protocols/E3_A_M1_calibration_v1_20261023.json": "e174ee0410003aa01106d81b4647822a9c4932348e3a7b09b9e348fbf917a0b0"
+  }
+}

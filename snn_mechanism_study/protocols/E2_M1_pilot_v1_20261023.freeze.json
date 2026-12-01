@@ -1,0 +1,34 @@
+{
+  "schema": "E2-M1-pilot-design-freeze-v1",
+  "study_date": "2026-10-23",
+  "frozen_at_utc": "2026-10-23T01:06:25.6523553Z",
+  "user_design_approval_record": "snn_mechanism_study/discussions/2026-10-23-E2-M1-pilot-design-freeze.md",
+  "status": "design_frozen",
+  "artifacts_sha256": {
+    "snn_mechanism_study/protocols/E2_M1_pilot_v1_20261023.md": "88a1c8964378df2427fbba0abe432d2ef1754f7ef087f460b5a5c6f8fd56f18c",
+    "snn_mechanism_study/protocols/E2_M1_pilot_v1_20261023.json": "1b2b0db28cbcce6eb2e0b0d13e6bef6067bbe9d64482b0cb769df3b91dbb2cbd"
+  },
+  "validation": {
+    "passed": true,
+    "design_only": true,
+    "simulation_steps_executed": 0,
+    "networks": 4,
+    "record_episodes": 40,
+    "registered_source_files": 132,
+    "source_hashes_unchanged": true,
+    "registered_anchors": 80,
+    "unique_deletion_seeds": 80,
+    "unique_branches": 3360,
+    "sham_branches": 160,
+    "edited_branches": 3200,
+    "max_closed_loop_environment_steps": 655200,
+    "e2_execution_directory_exists": false
+  },
+  "implementation_completed": false,
+  "engineering_acceptance_executed": false,
+  "actual_deletion_sets_generated": false,
+  "experimental_branches_executed": 0,
+  "execution_authorized": false,
+  "next_gate": "Explicit authorization for implementation and engineering acceptance; source snapshot and resource estimate before experiment launch.",
+  "immutable_receipt": true
+}

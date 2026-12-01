@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-10-26T01:31:03.370952+00:00",
+  "artifacts_sha256": {
+    "snn_mechanism_study/protocols/E3_B_M1_pilot_v1_20261026.md": "99965485b895d3f703ecd6d4b9fe5152cc9dcd146f1d36ccc9aa10ef4fbb5fc5",
+    "snn_mechanism_study/protocols/E3_B_M1_pilot_v1_20261026.json": "4523d28d0b6f06ee2f903e5aa24ce2420e2185492c5e103b67319d7cb5d0aa85"
+  }
+}

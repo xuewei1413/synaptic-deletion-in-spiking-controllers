@@ -1,0 +1,486 @@
+{
+  "block": "A",
+  "base_index": 53,
+  "seed": 61275054,
+  "raw_native_snapshot": {
+    "schema": "E2-CartPole-snapshot-v1",
+    "gymnasium": "1.2.2",
+    "parameters": {
+      "gravity": 9.8,
+      "masscart": 1.0,
+      "masspole": 0.1,
+      "total_mass": 1.1,
+      "length": 0.5,
+      "polemass_length": 0.05,
+      "force_mag": 10.0,
+      "tau": 0.02,
+      "kinematics_integrator": "euler",
+      "theta_threshold_radians": 0.20943951023931953,
+      "x_threshold": 2.4,
+      "_sutton_barto_reward": false,
+      "render_mode": null
+    },
+    "state": [
+      -0.043871221644048386,
+      -0.02268540847846351,
+      0.0015489755839948743,
+      -0.0018608130326416839
+    ],
+    "observation": [
+      -0.04387122020125389,
+      -0.02268540859222412,
+      0.001548975589685142,
+      -0.0018608130048960447
+    ],
+    "observation_dtype": "float32",
+    "environment_rng": {
+      "initialized": true,
+      "state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 11545444759708655051850105892396536116,
+          "inc": 73341818965302123486237047774241764153
+        },
+        "has_uint32": 0,
+        "uinteger": 0
+      }
+    },
+    "np_random_seed": 61275054,
+    "action_space_rng": {
+      "initialized": false,
+      "state": null
+    },
+    "observation_space_rng": {
+      "initialized": false,
+      "state": null
+    },
+    "steps_beyond_terminated": null,
+    "wrappers": [
+      {
+        "class": "TimeLimit",
+        "fields": {
+          "_max_episode_steps": 500,
+          "_elapsed_steps": 0
+        }
+      },
+      {
+        "class": "OrderEnforcing",
+        "fields": {
+          "_has_reset": true,
+          "_disable_render_order_enforcing": false
+        }
+      },
+      {
+        "class": "PassiveEnvChecker",
+        "fields": {
+          "checked_reset": true,
+          "checked_step": false,
+          "checked_render": false,
+          "close_called": false
+        }
+      }
+    ]
+  },
+  "distributions": {
+    "D0": {
+      "schema": "E2-CartPole-snapshot-v1",
+      "gymnasium": "1.2.2",
+      "parameters": {
+        "gravity": 9.8,
+        "masscart": 1.0,
+        "masspole": 0.1,
+        "total_mass": 1.1,
+        "length": 0.5,
+        "polemass_length": 0.05,
+        "force_mag": 10.0,
+        "tau": 0.02,
+        "kinematics_integrator": "euler",
+        "theta_threshold_radians": 0.20943951023931953,
+        "x_threshold": 2.4,
+        "_sutton_barto_reward": false,
+        "render_mode": null
+      },
+      "state": [
+        -0.043871221644048386,
+        0.02268540847846351,
+        -0.0015489755839948743,
+        0.0018608130326416839
+      ],
+      "observation": [
+        -0.04387122020125389,
+        0.02268540859222412,
+        -0.001548975589685142,
+        0.0018608130048960447
+      ],
+      "observation_dtype": "float32",
+      "environment_rng": {
+        "initialized": true,
+        "state": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 11545444759708655051850105892396536116,
+            "inc": 73341818965302123486237047774241764153
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "np_random_seed": 61275054,
+      "action_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "observation_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "steps_beyond_terminated": null,
+      "wrappers": [
+        {
+          "class": "TimeLimit",
+          "fields": {
+            "_max_episode_steps": 500,
+            "_elapsed_steps": 0
+          }
+        },
+        {
+          "class": "OrderEnforcing",
+          "fields": {
+            "_has_reset": true,
+            "_disable_render_order_enforcing": false
+          }
+        },
+        {
+          "class": "PassiveEnvChecker",
+          "fields": {
+            "checked_reset": true,
+            "checked_step": false,
+            "checked_render": false,
+            "close_called": false
+          }
+        }
+      ]
+    },
+    "Dtheta": {
+      "schema": "E2-CartPole-snapshot-v1",
+      "gymnasium": "1.2.2",
+      "parameters": {
+        "gravity": 9.8,
+        "masscart": 1.0,
+        "masspole": 0.1,
+        "total_mass": 1.1,
+        "length": 0.5,
+        "polemass_length": 0.05,
+        "force_mag": 10.0,
+        "tau": 0.02,
+        "kinematics_integrator": "euler",
+        "theta_threshold_radians": 0.20943951023931953,
+        "x_threshold": 2.4,
+        "_sutton_barto_reward": false,
+        "render_mode": null
+      },
+      "state": [
+        -0.043871221644048386,
+        0.02268540847846351,
+        -0.0612391804671959,
+        0.0018608130326416839
+      ],
+      "observation": [
+        -0.04387122020125389,
+        0.02268540859222412,
+        -0.061239179223775864,
+        0.0018608130048960447
+      ],
+      "observation_dtype": "float32",
+      "environment_rng": {
+        "initialized": true,
+        "state": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 11545444759708655051850105892396536116,
+            "inc": 73341818965302123486237047774241764153
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "np_random_seed": 61275054,
+      "action_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "observation_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "steps_beyond_terminated": null,
+      "wrappers": [
+        {
+          "class": "TimeLimit",
+          "fields": {
+            "_max_episode_steps": 500,
+            "_elapsed_steps": 0
+          }
+        },
+        {
+          "class": "OrderEnforcing",
+          "fields": {
+            "_has_reset": true,
+            "_disable_render_order_enforcing": false
+          }
+        },
+        {
+          "class": "PassiveEnvChecker",
+          "fields": {
+            "checked_reset": true,
+            "checked_step": false,
+            "checked_render": false,
+            "close_called": false
+          }
+        }
+      ]
+    },
+    "Domega": {
+      "schema": "E2-CartPole-snapshot-v1",
+      "gymnasium": "1.2.2",
+      "parameters": {
+        "gravity": 9.8,
+        "masscart": 1.0,
+        "masspole": 0.1,
+        "total_mass": 1.1,
+        "length": 0.5,
+        "polemass_length": 0.05,
+        "force_mag": 10.0,
+        "tau": 0.02,
+        "kinematics_integrator": "euler",
+        "theta_threshold_radians": 0.20943951023931953,
+        "x_threshold": 2.4,
+        "_sutton_barto_reward": false,
+        "render_mode": null
+      },
+      "state": [
+        -0.043871221644048386,
+        0.02268540847846351,
+        -0.0015489755839948743,
+        0.061488650426113345
+      ],
+      "observation": [
+        -0.04387122020125389,
+        0.02268540859222412,
+        -0.001548975589685142,
+        0.06148865073919296
+      ],
+      "observation_dtype": "float32",
+      "environment_rng": {
+        "initialized": true,
+        "state": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 11545444759708655051850105892396536116,
+            "inc": 73341818965302123486237047774241764153
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "np_random_seed": 61275054,
+      "action_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "observation_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "steps_beyond_terminated": null,
+      "wrappers": [
+        {
+          "class": "TimeLimit",
+          "fields": {
+            "_max_episode_steps": 500,
+            "_elapsed_steps": 0
+          }
+        },
+        {
+          "class": "OrderEnforcing",
+          "fields": {
+            "_has_reset": true,
+            "_disable_render_order_enforcing": false
+          }
+        },
+        {
+          "class": "PassiveEnvChecker",
+          "fields": {
+            "checked_reset": true,
+            "checked_step": false,
+            "checked_render": false,
+            "close_called": false
+          }
+        }
+      ]
+    },
+    "Dv": {
+      "schema": "E2-CartPole-snapshot-v1",
+      "gymnasium": "1.2.2",
+      "parameters": {
+        "gravity": 9.8,
+        "masscart": 1.0,
+        "masspole": 0.1,
+        "total_mass": 1.1,
+        "length": 0.5,
+        "polemass_length": 0.05,
+        "force_mag": 10.0,
+        "tau": 0.02,
+        "kinematics_integrator": "euler",
+        "theta_threshold_radians": 0.20943951023931953,
+        "x_threshold": 2.4,
+        "_sutton_barto_reward": false,
+        "render_mode": null
+      },
+      "state": [
+        -0.043871221644048386,
+        0.07814832678277081,
+        -0.0015489755839948743,
+        0.0018608130326416839
+      ],
+      "observation": [
+        -0.04387122020125389,
+        0.07814832776784897,
+        -0.001548975589685142,
+        0.0018608130048960447
+      ],
+      "observation_dtype": "float32",
+      "environment_rng": {
+        "initialized": true,
+        "state": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 11545444759708655051850105892396536116,
+            "inc": 73341818965302123486237047774241764153
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "np_random_seed": 61275054,
+      "action_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "observation_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "steps_beyond_terminated": null,
+      "wrappers": [
+        {
+          "class": "TimeLimit",
+          "fields": {
+            "_max_episode_steps": 500,
+            "_elapsed_steps": 0
+          }
+        },
+        {
+          "class": "OrderEnforcing",
+          "fields": {
+            "_has_reset": true,
+            "_disable_render_order_enforcing": false
+          }
+        },
+        {
+          "class": "PassiveEnvChecker",
+          "fields": {
+            "checked_reset": true,
+            "checked_step": false,
+            "checked_render": false,
+            "close_called": false
+          }
+        }
+      ]
+    },
+    "DC": {
+      "schema": "E2-CartPole-snapshot-v1",
+      "gymnasium": "1.2.2",
+      "parameters": {
+        "gravity": 9.8,
+        "masscart": 1.0,
+        "masspole": 0.1,
+        "total_mass": 1.1,
+        "length": 0.5,
+        "polemass_length": 0.05,
+        "force_mag": 10.0,
+        "tau": 0.02,
+        "kinematics_integrator": "euler",
+        "theta_threshold_radians": 0.20943951023931953,
+        "x_threshold": 2.4,
+        "_sutton_barto_reward": false,
+        "render_mode": null
+      },
+      "state": [
+        -0.043871221644048386,
+        0.07814832678277081,
+        -0.0612391804671959,
+        0.061488650426113345
+      ],
+      "observation": [
+        -0.04387122020125389,
+        0.07814832776784897,
+        -0.061239179223775864,
+        0.06148865073919296
+      ],
+      "observation_dtype": "float32",
+      "environment_rng": {
+        "initialized": true,
+        "state": {
+          "bit_generator": "PCG64",
+          "state": {
+            "state": 11545444759708655051850105892396536116,
+            "inc": 73341818965302123486237047774241764153
+          },
+          "has_uint32": 0,
+          "uinteger": 0
+        }
+      },
+      "np_random_seed": 61275054,
+      "action_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "observation_space_rng": {
+        "initialized": false,
+        "state": null
+      },
+      "steps_beyond_terminated": null,
+      "wrappers": [
+        {
+          "class": "TimeLimit",
+          "fields": {
+            "_max_episode_steps": 500,
+            "_elapsed_steps": 0
+          }
+        },
+        {
+          "class": "OrderEnforcing",
+          "fields": {
+            "_has_reset": true,
+            "_disable_render_order_enforcing": false
+          }
+        },
+        {
+          "class": "PassiveEnvChecker",
+          "fields": {
+            "checked_reset": true,
+            "checked_step": false,
+            "checked_render": false,
+            "close_called": false
+          }
+        }
+      ]
+    }
+  },
+  "preparation_environment_steps": 0,
+  "draw_reservation": {
+    "unit": "draw_reservations/A/b53/attempt_3f60ce6d7a104bc0831eb1efa693e91d",
+    "completion_sha256": "81cc86fdaf2f784f3c52b817e9023470b59ef3f851fd00efe0be4f7e8a9c4cd1"
+  }
+}

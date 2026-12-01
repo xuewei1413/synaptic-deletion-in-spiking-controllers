@@ -1,0 +1,961 @@
+{
+  "schema": "M1-shared-mechanism-cross-design-v1",
+  "status": "design_frozen_not_started",
+  "frozen_at_utc": "2026-11-09T10:24:18.863232+00:00",
+  "authorization": "先冻结64条交叉方案（推荐）; 本次先冻结设计，不启动实验",
+  "future_run_root_name": "M1_shared_mechanism_cross_20261109_v1",
+  "known_mothers": 8,
+  "base_episode_draws": 16,
+  "new_deletion_matrices": 8,
+  "forecast_branches": 64,
+  "native_truth_branches": 64,
+  "original_truth_gate_branches": 32,
+  "deleted_truth_branches": 32,
+  "maximum_native_environment_steps": 32000,
+  "new_training": 0,
+  "corrections": 0,
+  "extra_fixed_input_branches": 0,
+  "episode_cap": 500,
+  "neural_initial_voltage": 0.0,
+  "nominal_hidden_deletion_fraction": 0.2,
+  "deletion_count_rule": "floor(0.2 * original nonzero HH edge count), uniform without replacement",
+  "initial_state_rule": "sample native CartPole state once per base seed; pair state x and 2*x; preserve standard float32 observation mapping",
+  "predictor": "frozen AutomaticMemory; no retuning or model replacement",
+  "all_forecasts_before_any_truth": true,
+  "original_truth_bitwise_gate_before_deleted_truth": true,
+  "no_replacement_or_automatic_expansion": true,
+  "trials": [
+    {
+      "id": "g00",
+      "network_seed": 261300100,
+      "episode_seed": 61269001,
+      "deletion_seed": 71269001,
+      "parent_reference": {
+        "unit": "networks/n261300100/attempt_7d77861fe5774c96ad74e7af6f0f74ec",
+        "completion_sha256": "5ed295099c8460615644be5ba732d63b0c97eb700a6aee10bef2093b4b108dd3"
+      }
+    },
+    {
+      "id": "g01",
+      "network_seed": 261300100,
+      "episode_seed": 61269002,
+      "deletion_seed": 71269001,
+      "parent_reference": {
+        "unit": "networks/n261300100/attempt_7d77861fe5774c96ad74e7af6f0f74ec",
+        "completion_sha256": "5ed295099c8460615644be5ba732d63b0c97eb700a6aee10bef2093b4b108dd3"
+      }
+    },
+    {
+      "id": "g02",
+      "network_seed": 261300101,
+      "episode_seed": 61269003,
+      "deletion_seed": 71269002,
+      "parent_reference": {
+        "unit": "networks/n261300101/attempt_e4fad1ba5d5b4422b5d329569c3714e5",
+        "completion_sha256": "718c6694dd9439c888021ae529c33d99988a9330dd0f9de1d6f866ea0e2b31a0"
+      }
+    },
+    {
+      "id": "g03",
+      "network_seed": 261300101,
+      "episode_seed": 61269004,
+      "deletion_seed": 71269002,
+      "parent_reference": {
+        "unit": "networks/n261300101/attempt_e4fad1ba5d5b4422b5d329569c3714e5",
+        "completion_sha256": "718c6694dd9439c888021ae529c33d99988a9330dd0f9de1d6f866ea0e2b31a0"
+      }
+    },
+    {
+      "id": "g04",
+      "network_seed": 261300102,
+      "episode_seed": 61269005,
+      "deletion_seed": 71269003,
+      "parent_reference": {
+        "unit": "networks/n261300102/attempt_feb6087b4d5b4691b0dc150bee3025c8",
+        "completion_sha256": "50d0bc1e069173ea2da15afb55a23a120554a76fef341f56908987a0e79411fd"
+      }
+    },
+    {
+      "id": "g05",
+      "network_seed": 261300102,
+      "episode_seed": 61269006,
+      "deletion_seed": 71269003,
+      "parent_reference": {
+        "unit": "networks/n261300102/attempt_feb6087b4d5b4691b0dc150bee3025c8",
+        "completion_sha256": "50d0bc1e069173ea2da15afb55a23a120554a76fef341f56908987a0e79411fd"
+      }
+    },
+    {
+      "id": "g06",
+      "network_seed": 261300103,
+      "episode_seed": 61269007,
+      "deletion_seed": 71269004,
+      "parent_reference": {
+        "unit": "networks/n261300103/attempt_e37c345f09514d6e823cf65d4a4315a7",
+        "completion_sha256": "3addc2e4174c144dbe6547efe37785138d3df19d387adf23cd4c6795d1ee5c14"
+      }
+    },
+    {
+      "id": "g07",
+      "network_seed": 261300103,
+      "episode_seed": 61269008,
+      "deletion_seed": 71269004,
+      "parent_reference": {
+        "unit": "networks/n261300103/attempt_e37c345f09514d6e823cf65d4a4315a7",
+        "completion_sha256": "3addc2e4174c144dbe6547efe37785138d3df19d387adf23cd4c6795d1ee5c14"
+      }
+    },
+    {
+      "id": "g08",
+      "network_seed": 261300104,
+      "episode_seed": 61269009,
+      "deletion_seed": 71269005,
+      "parent_reference": {
+        "unit": "networks/n261300104/attempt_ee2b9a7870c348df807fbbd6ba57ccd8",
+        "completion_sha256": "2872c3ee650bb4788f854bbe02c0f17aa3de95597ac8f088327919d65638de82"
+      }
+    },
+    {
+      "id": "g09",
+      "network_seed": 261300104,
+      "episode_seed": 61269010,
+      "deletion_seed": 71269005,
+      "parent_reference": {
+        "unit": "networks/n261300104/attempt_ee2b9a7870c348df807fbbd6ba57ccd8",
+        "completion_sha256": "2872c3ee650bb4788f854bbe02c0f17aa3de95597ac8f088327919d65638de82"
+      }
+    },
+    {
+      "id": "g10",
+      "network_seed": 261300105,
+      "episode_seed": 61269011,
+      "deletion_seed": 71269006,
+      "parent_reference": {
+        "unit": "networks/n261300105/attempt_f351f028072c4196bc5804bb39a653bf",
+        "completion_sha256": "2bc4db4a025e1a3b1a1c640961e82357f3492661c184a952deb038b44eeb9a7e"
+      }
+    },
+    {
+      "id": "g11",
+      "network_seed": 261300105,
+      "episode_seed": 61269012,
+      "deletion_seed": 71269006,
+      "parent_reference": {
+        "unit": "networks/n261300105/attempt_f351f028072c4196bc5804bb39a653bf",
+        "completion_sha256": "2bc4db4a025e1a3b1a1c640961e82357f3492661c184a952deb038b44eeb9a7e"
+      }
+    },
+    {
+      "id": "g12",
+      "network_seed": 261300106,
+      "episode_seed": 61269013,
+      "deletion_seed": 71269007,
+      "parent_reference": {
+        "unit": "networks/n261300106/attempt_2306d47d559247c0be702858beadbe42",
+        "completion_sha256": "bc60c7e76459ddecbfc233d9c2f719000c4c80876371dde1f4ac82c961f0d926"
+      }
+    },
+    {
+      "id": "g13",
+      "network_seed": 261300106,
+      "episode_seed": 61269014,
+      "deletion_seed": 71269007,
+      "parent_reference": {
+        "unit": "networks/n261300106/attempt_2306d47d559247c0be702858beadbe42",
+        "completion_sha256": "bc60c7e76459ddecbfc233d9c2f719000c4c80876371dde1f4ac82c961f0d926"
+      }
+    },
+    {
+      "id": "g14",
+      "network_seed": 261300107,
+      "episode_seed": 61269015,
+      "deletion_seed": 71269008,
+      "parent_reference": {
+        "unit": "networks/n261300107/attempt_649e9f63d31e46c0be3ec4839ce20c1a",
+        "completion_sha256": "b9647f752155eddd72e53a761cda28e33116f8f5d5e8c14be51f184ce99396bf"
+      }
+    },
+    {
+      "id": "g15",
+      "network_seed": 261300107,
+      "episode_seed": 61269016,
+      "deletion_seed": 71269008,
+      "parent_reference": {
+        "unit": "networks/n261300107/attempt_649e9f63d31e46c0be3ec4839ce20c1a",
+        "completion_sha256": "b9647f752155eddd72e53a761cda28e33116f8f5d5e8c14be51f184ce99396bf"
+      }
+    }
+  ],
+  "branches": [
+    {
+      "id": "g00_native_original",
+      "trial": "g00",
+      "network_seed": 261300100,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269001,
+      "deletion_seed": null
+    },
+    {
+      "id": "g00_native_deleted20",
+      "trial": "g00",
+      "network_seed": 261300100,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269001,
+      "deletion_seed": 71269001
+    },
+    {
+      "id": "g00_initial_x2_original",
+      "trial": "g00",
+      "network_seed": 261300100,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269001,
+      "deletion_seed": null
+    },
+    {
+      "id": "g00_initial_x2_deleted20",
+      "trial": "g00",
+      "network_seed": 261300100,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269001,
+      "deletion_seed": 71269001
+    },
+    {
+      "id": "g01_native_original",
+      "trial": "g01",
+      "network_seed": 261300100,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269002,
+      "deletion_seed": null
+    },
+    {
+      "id": "g01_native_deleted20",
+      "trial": "g01",
+      "network_seed": 261300100,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269002,
+      "deletion_seed": 71269001
+    },
+    {
+      "id": "g01_initial_x2_original",
+      "trial": "g01",
+      "network_seed": 261300100,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269002,
+      "deletion_seed": null
+    },
+    {
+      "id": "g01_initial_x2_deleted20",
+      "trial": "g01",
+      "network_seed": 261300100,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269002,
+      "deletion_seed": 71269001
+    },
+    {
+      "id": "g02_native_original",
+      "trial": "g02",
+      "network_seed": 261300101,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269003,
+      "deletion_seed": null
+    },
+    {
+      "id": "g02_native_deleted20",
+      "trial": "g02",
+      "network_seed": 261300101,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269003,
+      "deletion_seed": 71269002
+    },
+    {
+      "id": "g02_initial_x2_original",
+      "trial": "g02",
+      "network_seed": 261300101,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269003,
+      "deletion_seed": null
+    },
+    {
+      "id": "g02_initial_x2_deleted20",
+      "trial": "g02",
+      "network_seed": 261300101,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269003,
+      "deletion_seed": 71269002
+    },
+    {
+      "id": "g03_native_original",
+      "trial": "g03",
+      "network_seed": 261300101,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269004,
+      "deletion_seed": null
+    },
+    {
+      "id": "g03_native_deleted20",
+      "trial": "g03",
+      "network_seed": 261300101,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269004,
+      "deletion_seed": 71269002
+    },
+    {
+      "id": "g03_initial_x2_original",
+      "trial": "g03",
+      "network_seed": 261300101,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269004,
+      "deletion_seed": null
+    },
+    {
+      "id": "g03_initial_x2_deleted20",
+      "trial": "g03",
+      "network_seed": 261300101,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269004,
+      "deletion_seed": 71269002
+    },
+    {
+      "id": "g04_native_original",
+      "trial": "g04",
+      "network_seed": 261300102,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269005,
+      "deletion_seed": null
+    },
+    {
+      "id": "g04_native_deleted20",
+      "trial": "g04",
+      "network_seed": 261300102,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269005,
+      "deletion_seed": 71269003
+    },
+    {
+      "id": "g04_initial_x2_original",
+      "trial": "g04",
+      "network_seed": 261300102,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269005,
+      "deletion_seed": null
+    },
+    {
+      "id": "g04_initial_x2_deleted20",
+      "trial": "g04",
+      "network_seed": 261300102,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269005,
+      "deletion_seed": 71269003
+    },
+    {
+      "id": "g05_native_original",
+      "trial": "g05",
+      "network_seed": 261300102,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269006,
+      "deletion_seed": null
+    },
+    {
+      "id": "g05_native_deleted20",
+      "trial": "g05",
+      "network_seed": 261300102,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269006,
+      "deletion_seed": 71269003
+    },
+    {
+      "id": "g05_initial_x2_original",
+      "trial": "g05",
+      "network_seed": 261300102,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269006,
+      "deletion_seed": null
+    },
+    {
+      "id": "g05_initial_x2_deleted20",
+      "trial": "g05",
+      "network_seed": 261300102,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269006,
+      "deletion_seed": 71269003
+    },
+    {
+      "id": "g06_native_original",
+      "trial": "g06",
+      "network_seed": 261300103,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269007,
+      "deletion_seed": null
+    },
+    {
+      "id": "g06_native_deleted20",
+      "trial": "g06",
+      "network_seed": 261300103,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269007,
+      "deletion_seed": 71269004
+    },
+    {
+      "id": "g06_initial_x2_original",
+      "trial": "g06",
+      "network_seed": 261300103,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269007,
+      "deletion_seed": null
+    },
+    {
+      "id": "g06_initial_x2_deleted20",
+      "trial": "g06",
+      "network_seed": 261300103,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269007,
+      "deletion_seed": 71269004
+    },
+    {
+      "id": "g07_native_original",
+      "trial": "g07",
+      "network_seed": 261300103,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269008,
+      "deletion_seed": null
+    },
+    {
+      "id": "g07_native_deleted20",
+      "trial": "g07",
+      "network_seed": 261300103,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269008,
+      "deletion_seed": 71269004
+    },
+    {
+      "id": "g07_initial_x2_original",
+      "trial": "g07",
+      "network_seed": 261300103,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269008,
+      "deletion_seed": null
+    },
+    {
+      "id": "g07_initial_x2_deleted20",
+      "trial": "g07",
+      "network_seed": 261300103,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269008,
+      "deletion_seed": 71269004
+    },
+    {
+      "id": "g08_native_original",
+      "trial": "g08",
+      "network_seed": 261300104,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269009,
+      "deletion_seed": null
+    },
+    {
+      "id": "g08_native_deleted20",
+      "trial": "g08",
+      "network_seed": 261300104,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269009,
+      "deletion_seed": 71269005
+    },
+    {
+      "id": "g08_initial_x2_original",
+      "trial": "g08",
+      "network_seed": 261300104,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269009,
+      "deletion_seed": null
+    },
+    {
+      "id": "g08_initial_x2_deleted20",
+      "trial": "g08",
+      "network_seed": 261300104,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269009,
+      "deletion_seed": 71269005
+    },
+    {
+      "id": "g09_native_original",
+      "trial": "g09",
+      "network_seed": 261300104,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269010,
+      "deletion_seed": null
+    },
+    {
+      "id": "g09_native_deleted20",
+      "trial": "g09",
+      "network_seed": 261300104,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269010,
+      "deletion_seed": 71269005
+    },
+    {
+      "id": "g09_initial_x2_original",
+      "trial": "g09",
+      "network_seed": 261300104,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269010,
+      "deletion_seed": null
+    },
+    {
+      "id": "g09_initial_x2_deleted20",
+      "trial": "g09",
+      "network_seed": 261300104,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269010,
+      "deletion_seed": 71269005
+    },
+    {
+      "id": "g10_native_original",
+      "trial": "g10",
+      "network_seed": 261300105,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269011,
+      "deletion_seed": null
+    },
+    {
+      "id": "g10_native_deleted20",
+      "trial": "g10",
+      "network_seed": 261300105,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269011,
+      "deletion_seed": 71269006
+    },
+    {
+      "id": "g10_initial_x2_original",
+      "trial": "g10",
+      "network_seed": 261300105,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269011,
+      "deletion_seed": null
+    },
+    {
+      "id": "g10_initial_x2_deleted20",
+      "trial": "g10",
+      "network_seed": 261300105,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269011,
+      "deletion_seed": 71269006
+    },
+    {
+      "id": "g11_native_original",
+      "trial": "g11",
+      "network_seed": 261300105,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269012,
+      "deletion_seed": null
+    },
+    {
+      "id": "g11_native_deleted20",
+      "trial": "g11",
+      "network_seed": 261300105,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269012,
+      "deletion_seed": 71269006
+    },
+    {
+      "id": "g11_initial_x2_original",
+      "trial": "g11",
+      "network_seed": 261300105,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269012,
+      "deletion_seed": null
+    },
+    {
+      "id": "g11_initial_x2_deleted20",
+      "trial": "g11",
+      "network_seed": 261300105,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269012,
+      "deletion_seed": 71269006
+    },
+    {
+      "id": "g12_native_original",
+      "trial": "g12",
+      "network_seed": 261300106,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269013,
+      "deletion_seed": null
+    },
+    {
+      "id": "g12_native_deleted20",
+      "trial": "g12",
+      "network_seed": 261300106,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269013,
+      "deletion_seed": 71269007
+    },
+    {
+      "id": "g12_initial_x2_original",
+      "trial": "g12",
+      "network_seed": 261300106,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269013,
+      "deletion_seed": null
+    },
+    {
+      "id": "g12_initial_x2_deleted20",
+      "trial": "g12",
+      "network_seed": 261300106,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269013,
+      "deletion_seed": 71269007
+    },
+    {
+      "id": "g13_native_original",
+      "trial": "g13",
+      "network_seed": 261300106,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269014,
+      "deletion_seed": null
+    },
+    {
+      "id": "g13_native_deleted20",
+      "trial": "g13",
+      "network_seed": 261300106,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269014,
+      "deletion_seed": 71269007
+    },
+    {
+      "id": "g13_initial_x2_original",
+      "trial": "g13",
+      "network_seed": 261300106,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269014,
+      "deletion_seed": null
+    },
+    {
+      "id": "g13_initial_x2_deleted20",
+      "trial": "g13",
+      "network_seed": 261300106,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269014,
+      "deletion_seed": 71269007
+    },
+    {
+      "id": "g14_native_original",
+      "trial": "g14",
+      "network_seed": 261300107,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269015,
+      "deletion_seed": null
+    },
+    {
+      "id": "g14_native_deleted20",
+      "trial": "g14",
+      "network_seed": 261300107,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269015,
+      "deletion_seed": 71269008
+    },
+    {
+      "id": "g14_initial_x2_original",
+      "trial": "g14",
+      "network_seed": 261300107,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269015,
+      "deletion_seed": null
+    },
+    {
+      "id": "g14_initial_x2_deleted20",
+      "trial": "g14",
+      "network_seed": 261300107,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269015,
+      "deletion_seed": 71269008
+    },
+    {
+      "id": "g15_native_original",
+      "trial": "g15",
+      "network_seed": 261300107,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "original",
+      "episode_seed": 61269016,
+      "deletion_seed": null
+    },
+    {
+      "id": "g15_native_deleted20",
+      "trial": "g15",
+      "network_seed": 261300107,
+      "condition": "native",
+      "initial_state_scale": 1.0,
+      "structure": "deleted20",
+      "episode_seed": 61269016,
+      "deletion_seed": 71269008
+    },
+    {
+      "id": "g15_initial_x2_original",
+      "trial": "g15",
+      "network_seed": 261300107,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "original",
+      "episode_seed": 61269016,
+      "deletion_seed": null
+    },
+    {
+      "id": "g15_initial_x2_deleted20",
+      "trial": "g15",
+      "network_seed": 261300107,
+      "condition": "initial_x2",
+      "initial_state_scale": 2.0,
+      "structure": "deleted20",
+      "episode_seed": 61269016,
+      "deletion_seed": 71269008
+    }
+  ],
+  "protocol_sha256": "45a9bd70bc2b2b2975ff1edba47a095c12b627928d0e49465ae9512191015823",
+  "metrics_sha256": "3ed068a2ec351652ddb74146e296559125fbc1c175552622cf86720451628a79",
+  "development_summary_sha256": "b4da1bccc33e334f4b17805a42d12c55f181745928650934b2807055d9c46347",
+  "inventory_completion_sha256": "f9c2a7d86761f08d85592e367616154f5d2a080f7c57afe4ba29d6c351adfad3",
+  "historical_seed_registry_files": {
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_basic_20261021_144912_44c0e8\\plan.json": "2f43bcc9cb33e2e635629106e022538d568c086c5e569492e7efad689ac2324a",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_full_20261022_025252_bbacdf\\plan.json": "099f8f5509665481731e88f23c6a6110c1e062cdb78110a300b3d0d2cf1d1964",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_plan_20261022_013312_411b1c\\plan.json": "099f8f5509665481731e88f23c6a6110c1e062cdb78110a300b3d0d2cf1d1964",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_plan_20261022_014212_fabde5\\plan.json": "099f8f5509665481731e88f23c6a6110c1e062cdb78110a300b3d0d2cf1d1964",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_smoke_20261022_013315_d942cd\\plan.json": "5cdd2d9cc3aab238de32e33c1a4f83f1f60b57ee796b81aa0e0a9698c0d05e46",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_smoke_20261022_014215_672735\\plan.json": "5cdd2d9cc3aab238de32e33c1a4f83f1f60b57ee796b81aa0e0a9698c0d05e46",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E0_M1_smoke_20261022_024725_f56217\\plan.json": "5cdd2d9cc3aab238de32e33c1a4f83f1f60b57ee796b81aa0e0a9698c0d05e46",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E1_localization_acceptance_20261022T105356_37e413\\plan.json": "3f0bdc239bba31252bc6ccf05200b344e50854dff0bf02bd23762a62856eae3e",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E1_localization_full_20261022T105813_972dee\\plan.json": "e3fda827fc8aab7bd35e1e1f3d79780afe3626f787e04d3b65ce2130bfebf8ed",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E1_M1_acceptance_20261022T033002_65485f\\config.json": "6670b974b322011558fc36d1ae5b367d6d3d4a2385b52e64d953b7c7a08503ff",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E1_M1_pilot_20261022T033243_0d8923\\config.json": "b3a712caf58b4904273c0dcc80e151073555115e7940499ae9cc8e1d559435bd",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E1_state_metrics_acceptance_20261023T003111_e8ff94\\plan.json": "1e00312fb53f4a052bd7dbd6c8deba2c6718cb65330874bd7f124592f4d8ed40",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E1_state_metrics_full_20261023T003404_088821\\plan.json": "b750ea534d784df5f9098b65ef5f5d3506e43377a40faabc98a78c412922a5d1",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E2_M1_lesion_acceptance_20261023T015404_0a0341\\plan.json": "1dcfcc989832ff79498334fb7a6104d5024b9ec9a863ff0f635e66e113e002bb",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E2_M1_lesion_pilot_prepared_20261023T015614_f020ad\\plan.json": "9061b68ab5885ac89cbb551f0ba9bb42a808e561f96ad1539fd1c1484da70ac1",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E2_M1_sham_development_20261023T012503_f1e631\\plan.json": "33f1f9c6ca437da93b054218dcabac73145b4c1c494ab6152a2f6307fc1994d0",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E2_M1_sham_full_20261023T012733_360275\\plan.json": "036725211a13b05b4b635c1529686de5a9e33a25344e46cd4d71f89ae16637ca",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_A_M1_acceptance_20261023T064908_06df20\\plan.json": "ff680ad563415ee35bfe3ce042f4644d3eb5175804d6db54771c5257d2cd185c",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_A_M1_acceptance_20261023T065408_90e3b4\\plan.json": "ff680ad563415ee35bfe3ce042f4644d3eb5175804d6db54771c5257d2cd185c",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_A_M1_boundary_calibration_20261026T032438_c14240\\plan.json": "5df7764dad868610a0928f520d87283a4df98f6ebfd87c2f3f5445c9216f59bb",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_A_M1_boundary_measurement_20261026T032924_6c267d\\plan.json": "7161b9342112690a81ed11dbe4310a0b6b108757542ede18cfcae8106d24d826",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_A_M1_calibration_20261023T091004_7a9c3e\\plan.json": "e174ee0410003aa01106d81b4647822a9c4932348e3a7b09b9e348fbf917a0b0",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_A_M1_development_prepared_20261023T065950_59bcad\\plan.json": "e6b2d7d0cd9538f99ea66ca7b53afee8abe4ce87b200bf34879cadef53887811",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_B_M1_closed_loop_20261026T023132_0d3620\\plan.json": "6b17f8887b3b2347b025f6bfd3bc04c478b2f3077311f6a34197514508b93183",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3_B_M1_pilot_20261026T013102_04e6c2\\plan.json": "4523d28d0b6f06ee2f903e5aa24ce2420e2185492c5e103b67319d7cb5d0aa85",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3C_M1_formula_audit_20261026T074740_0b63c4\\plan.json": "54c0abc00707f3f06eb2a4cc53d129cf8b6c1950428aba2463f78cdb82fd946f",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3C_M1_formula_audit_20261026T074929_dc066c\\plan.json": "f1868959a1097624be5520d3e01dfc01ff2704cf1707a19f9ade1c1e8a0be6ab",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3C_M1_structure_output_cross_20261029T011659_e892fd\\config.json": "fe4798968cab668ad065439b2c71a9e506afba4c2a331d93cb35b958f3edcdbd",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3D_M1_fine_output_20261029T063448_f5c2ab\\config.json": "25559aa440881ad10d783c9c7ae5049a01e9048c7ab013acc05e7eea3c189e8a",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3D_M1_fine_output_20261029T063448_f5c2ab\\selection\\attempt_9c8a1ab051a44eeda0a4468cff77246b\\plan.json": "a7eff0857cf201d56bf4dee86b6889e1ef2715a7e8afa28fb6955787b56707dd",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E3D_M1_formula_supplement_v2_20261029T091043_ba226d\\plan.json": "99253d55fdfb9dcc0994bffdcc904dfd4da5389138a42e2b0a1dae56c8b4b41a",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E4_M1_pathway_20261030T003932_84a6cb\\plan.json": "8b56edb968f17db606fb5aac1426d511b34e9cd02e064828ab32ab2fe0113727",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5_M1_predictive_correction_20261030T020807_f5168d\\plan.json": "bc050960315058df243a2b77eeb2fb9b94b03d3bba609fffbb1542cee0f24550",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5_M1_predictive_correction_20261030T020807_f5168d\\selection\\attempt_2fb2977ff9874deea7f92ba82f7466bd\\final_plan.json": "016511e64bc17d9bb4ab6d72983a3c178e602e94b9f1a31c63023670cbf238d0",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5B_M1_path_timing_development_20261030T032852_103eff\\plan.json": "19f1d34fa9dddff9a298abf0f03293c06a2f30a465ce9de379ed588f11f08a48",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5C_M1_prospective_20261030T060430_9a1cb2\\choices\\attempt_1c69812bae2644108fff7605d14bdcc1\\final_plan.json": "2b3cb7e93326d2b91ce1972c34dd767499cda932f8056158ac59e6b3444105fe",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5C_M1_prospective_20261030T060430_9a1cb2\\context_plan.json": "62a1ef742d8e2c4d1be666b719c9597dee913c2783bc6060d83fd1618a157808",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5C_M1_prospective_20261030T060430_9a1cb2\\plan.json": "ae594522b326f125daab841c39a03f04245c31e8b099971f3715dbbf869528c1",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5C_M1_prospective_20261030T060430_9a1cb2\\screening\\attempt_4a13ec6fd5134a678857d3961e23ccc6\\plan.json": "ae594522b326f125daab841c39a03f04245c31e8b099971f3715dbbf869528c1",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5C_M1_truth_20261030T070152_cd057f\\plan.json": "85bb309fdf9bc7fdff7e56f67f2cfaa17f0f8eef95074964034513fcccab02e4",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5D_M1_new_parents_20261030T101447_337f88\\choices\\attempt_84f2a5db6d0e4723b6bcdbba99f02979\\final_plan.json": "109048ebeb8c83f0ffaf77fba19da1dbe1a007d8877cf76819069e42216638c4",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5D_M1_new_parents_20261030T101447_337f88\\config.json": "8464150512e6e1a5b0480f2da94961506dff47d2edbd67285c4a31d4fc1ccdcf",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5D_M1_new_parents_20261030T101447_337f88\\context_plan.json": "89dea720c423c75f649435203cd7f64fb9b1373e975d83a08fc26280eb9085f4",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5D_M1_new_parents_20261030T101447_337f88\\contexts\\attempt_f2be48662af94ac3872ddde61c287f6b\\context_plan.json": "89dea720c423c75f649435203cd7f64fb9b1373e975d83a08fc26280eb9085f4",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5D_M1_new_parents_20261030T101447_337f88\\plan.json": "c00ccd7e767af6f985a50395faa46a3d810df13042627cf054dc9b43eab2e002",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5D_M1_new_parents_20261030T101447_337f88\\screening\\attempt_43e6158aea214cf4816924779586b83e\\plan.json": "c00ccd7e767af6f985a50395faa46a3d810df13042627cf054dc9b43eab2e002",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_action_diversity_20261104_v1\\plan\\attempt_33bf65b005aa464aa8950328bbe7d71c\\plan.json": "cbef3a1fd7a202dc7cdfeb61ea6196e9d0510a7910cd269585d51e91ddc5b3e7",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_action_recoverability_20261104_v1\\plan\\attempt_872328c6cb464312b0f704fd1c922a4f\\plan.json": "dbbe27e86f99a8d89fe2ee4bece433e05718df77f29e9df7cb6474bfa4b8afb2",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_angle_headroom_seal_20261104_v1\\screen_plan\\attempt_0dd242e9c41b43bc877936b35a372c66\\plan.json": "a849587334ab8097c6c7e519647163ac23d6be5efa1fa92c12b9e8dc19c6e371",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_assisted_collection_20261103_v1\\collection_plan\\attempt_c6ca53f8ac1b4acf964638eb3871a698\\plan.json": "102117c32b5be64ff546e7aa7a217d74375b4d6085931a8d87ea43dd28fd3823",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_automatic_new_parents_20261105_v1\\collection_plan\\attempt_5ff56f81f5244bcea9cf56ccb3c8985d\\plan.json": "1174d81cc54104cbec3da5fbe67b3846ab990cd56086b0c0a942e80cef7813e5",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_automatic_new_parents_20261105_v1\\config.json": "a0541d336313605e07c0f8f4adc4468004ad062777a549da18d8e78220f0861e",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_automatic_new_parents_20261105_v1\\plan.json": "afd3b8420c032d1f6ce27fc9f074d671789b5e6d4e1f72abd0b7363c836cb073",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_automatic_new_parents_20261105_v1\\test_plan\\attempt_929033619d29488990e78e14966cd4e8\\plan.json": "afd3b8420c032d1f6ce27fc9f074d671789b5e6d4e1f72abd0b7363c836cb073",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_automatic_protection_validation_20261105_v1\\collection_plan\\attempt_7a32aaedebb345bb84049e5f9bcb0675\\plan.json": "b25ea2012278cd07257291cbe3e9c24c875148a60792469093afd1321924ad1d",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_boundary_holdout_20261103_v1\\collection_plan\\attempt_aecb9c4377834a44aeda0b39f9de992b\\plan.json": "19a1fc2d0148b541f5f781b9f101569faea81538efc9fe1cb2400c54b9113a01",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_budget_sweep_20261103_v1\\plan.json": "f495c056d0fb8ce065f50813776fd6f9c6ec3d4d6ffcab91504f917ceea0cb74",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_confirm32_20261103_v1\\config.json": "8a95a53041aed20056b9bf9f30a0e72a20f636405943406cf9436a3599caac49",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_controlled_strata_20261103_v1\\collection_plan\\attempt_a2ff7b23203242dda39a227f66b89694\\plan.json": "8f939cd2aeeefcc70576cf4f53884f443b0c908c85d9b76d79432025b710038f",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_cost_holdout_20261103_v1\\plan.json": "852d66b4e2e94e034e6079044097239102588e4fad0c49681c4e3d68c8e92558",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_counterfactual_20261103_v1\\plan.json": "597c43192ef2d38f9a2a2e78522a0854b4d4d21c2e66b067142a7773534417a2",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_decision_strata_20261104_v1\\collection_plan\\attempt_7a09a65b564c49d99645b7f0b713eb60\\plan.json": "8f938f108e63d73f48f370efa07e2495692e95d1c4c4a06c0e475a305c5f2b0d",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_development_20261103_v1\\development_config.json": "c72749a66f73a862156552b2f3f844decb7e9c94f743dd2ac5053221e8bae6e2",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_extended_recovery_validation_20261104_v1\\plan\\attempt_4c3dfc6ca7524737b804d71eb2e23c5d\\plan.json": "fc23f214035cfa496560a254f0a39511bcfcea80005dfabf8910f1c6586d32d6",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_feasibility_benefit_development_20261104_v1\\plan\\attempt_37592fb2610d4fbea0f75604eb3055a7\\plan.json": "f222ae1ceae881f0206a35615616971ffc9f326829ac864ac5caee879c1bfdce",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_match_cost_20261103_v1\\plan.json": "3ad1bd6b517a803978eae3c4c966bfc9b5f1d1f5834860ebd49cf2a43a34fdb8",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_portfolio_rule_20261104_v1\\development_plan\\attempt_50e2211749174f52977c47e78982948e\\plan.json": "c140c748e48624d895a7959b723e794a095240997b2e2ee1a8538cb67d7e329b",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_portfolio_validation_20261104_v1\\collection_plan\\attempt_e610fcc0a0ec45008c279f19839f648d\\plan.json": "5889deadf6e05dd69bd7ead8c5edfc4a266dcd7cfd1e2630c23ca2d9b03d3627",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_return_prefix_20261104_v1\\collection_plan\\attempt_1ca65d778e124eaea7fb718c67201177\\plan.json": "106c0d584862288b34fba38f2e90a4b3af6b8b7b3cd6c0bd9622d6b879d1e9c4",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_return_prefix_lead_check_20261104_v1\\collection_plan\\attempt_ec60c4774a884625b466cde2f6f7624f\\plan.json": "ae8abd5b804a0ba2e2fb5f4f207a349b953a572c3ff99aca6a3a83c45f12f6b7",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_reversal_collection_20261103_v1\\collection_plan\\attempt_6335b8bf72ab410fb2b46025aca7859b\\plan.json": "97a7ceab23662a5f7ced30ac7325578a30ab02e091a06245c78b58332c52ddf9",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_reversal_validation_20261103_v1\\plan.json": "45f9f33711d30e645ea1f7ee0458d9bb27755f6634f0c7f65be25dc642475cad",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_safe_action_closed_loop_20261104_v1\\plan\\attempt_a9ccf2f70d074c23ad864108164a9e69\\plan.json": "28d7b987e836965e7c2b5927821a8941f7af4f0598b7c23dd0e5135b4e0fa115",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_safe_action_inverse_20261104_v1\\plan\\attempt_e51b3a18f1e447e886ebd65d882d1cdb\\plan.json": "5b5448fbfc2e62725c195f2d0bdcf62530742121fe0cbca2f7c34b4a2749bd71",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_safe_path_audit_20261104_v1\\plan\\attempt_80a67c82042a4823963766f74985ea66\\plan.json": "483dabb2e7b94439ab276b1a6171b8475cc4b84c00ce2813fe16a32eed30fe53",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_second_rank_20261103_v1\\plan.json": "3b8caff3cf80026f5a31614da7b6d07283312f2bc8b31847c10ce3384e45f5c4",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_trigger_ablation_20261103_v1\\config.json": "85c462f8b6cae9c0285be7b8c8e85bc8d35e56ea4e2fc12b681fde4e9ba6ddd3",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_two_boundary_search_20261104_v1\\plan\\attempt_7813322e1e0d4e348bd788c6cebcca03\\plan.json": "952bc623ff95125539b21479a1708a425cedca8457d337ea3672e9b5309ad465",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E5E_M1_two_stage_20261103_v1\\config.json": "0b9db399bd709968bdbe9c7184bec18e825dcdf3277aac7682ce3ade6882416d",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_2_M1_new_networks_20261027T113211_a8ad38\\config.json": "f4fea14e90bfcbcf0a512fe53ac118acca7f2bcb5fd1cf0b1dae99812c0574db",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_2_M1_new_networks_20261027T113211_a8ad38\\validation_inventory\\attempt_1231e87055c544459e63d49950d2fed8\\plan.json": "909a378d7743bd4e9fd58693c0f9156fabc04cee13ece49a7086d8b3d4b39ec0",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_3_M1_state_restoration_20261028T011703_48f3ca\\plan.json": "6a2b71953040ae37cfad9235d1e84a95aa0c4d564f87dbc080b45f8d5c4d0390",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_4_M1_two_step_20261028T070931_76ec2b\\plan.json": "0ffbeac37523b90307fa8ea177d2c7755e2a57f47de64e9bb085fb085694a02f",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_5_M1_long_memory_20261028T080332_24d149\\plan.json": "dd36abe780874febfa9b4d9e333945c7be362c7030415467fd0035e1de328324",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_6_M1_full_validation_20261028T091501_9d96d4\\config.json": "bca18abc14e3b64476585d0581549f132feaa261ce8965d5dc3dd2afe58378de",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_M1_joint_holdout_20261027T063806_694cb8\\plan.json": "bde9b713d067a85df0f9e2d0950894b4cd09daa37e5fdd4af0ab8b1dd4a1a01d",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_M1_reduced_prediction_pilot_20261026T084444_c9cbf3\\plan.json": "d522fe97f9d885e81b9e0605f623960036b2edc1f00109410b96f8f77995d3d5",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_M1_risk_retention_20261027T025102_3dfde4\\plan.json": "96afa95dce9bd84b44dfdc17bca9e96cb51c084cbd610054a4f1f29177b21948",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_M1_sparse_holdout_20261027T004918_1f7c0a\\plan.json": "fd645d0c12d5255d53ffd09f3c5cbc9a7994b0f9aa20a5e9eaf3a62a15f83d55",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E6_M1_sparse_increment_development_20261026T092558_fbe166\\plan.json": "1bcfcf152fb6cd958d142cbcef25318357a9c56b689d2074179520fc0c2ed3e5",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\E7_M1_unseen_intervention_20261029T110214_afcb23\\plan.json": "e37e80d5e02b78be16ee9f642181a05b90b39528118f42a3fe952087a0dedc0a",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\M1_layer_rule_holdout_20261108_v1\\plan.json": "0074ad5648e9495fc7bb7ea8da8dcdfd8f0473e8f569ed4773f60a8d9ebf265e",
+    "E:\\结构动力智能\\实验1-lxw重跑\\snn_mechanism_study\\results\\M1_structure_state_cross_20261106_v1\\plan.json": "3475252f101ab89691abc3e66064237411817e1378524861976b3912a01a747d"
+  },
+  "fresh_episode_seeds": [
+    61269001,
+    61269002,
+    61269003,
+    61269004,
+    61269005,
+    61269006,
+    61269007,
+    61269008,
+    61269009,
+    61269010,
+    61269011,
+    61269012,
+    61269013,
+    61269014,
+    61269015,
+    61269016
+  ],
+  "fresh_deletion_seeds": [
+    71269001,
+    71269002,
+    71269003,
+    71269004,
+    71269005,
+    71269006,
+    71269007,
+    71269008
+  ],
+  "matrices_and_episodes_not_generated": true,
+  "implementation_and_launch_not_authorized_by_this_design_freeze": true,
+  "no_network_selection_or_evolution_algorithm": true
+}

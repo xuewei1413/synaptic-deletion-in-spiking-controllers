@@ -1,0 +1,7 @@
+{
+  "created_at_utc": "2026-10-26T02:31:37.530495+00:00",
+  "artifacts_sha256": {
+    "snn_mechanism_study/protocols/E3_B_M1_closed_loop_v1_20261026.md": "611de2332e5039b76c35af227b35933de198bc0683adf85dd70a1098099f8f0e",
+    "snn_mechanism_study/protocols/E3_B_M1_closed_loop_v1_20261026.json": "6b17f8887b3b2347b025f6bfd3bc04c478b2f3077311f6a34197514508b93183"
+  }
+}

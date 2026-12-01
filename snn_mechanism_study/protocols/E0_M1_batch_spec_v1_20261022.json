@@ -1,0 +1,138 @@
+{
+  "schema": "E0-M1-batch-launch-plan-v1",
+  "status": "proposed_not_executable",
+  "study_date": "2026-10-22",
+  "source_plan": "E:/结构动力智能/实验1-lxw重跑/snn_mechanism_study/results/E0_M1_plan_20261022_014212_fabde5/plan.json",
+  "source_plan_sha256": "099f8f5509665481731e88f23c6a6110c1e062cdb78110a300b3d0d2cf1d1964",
+  "scope": {
+    "groups": 136,
+    "branch_records": 456,
+    "unique_executions": 272,
+    "import_development_results": false,
+    "additional_scientific_conditions": false
+  },
+  "execution": {
+    "background": true,
+    "worker_count": 1,
+    "numerical_threads": 1,
+    "automatic_batch_progression_after_quality_pass": true,
+    "automatic_start_on_login": false,
+    "requires_batch_runner_implementation": true,
+    "requires_explicit_full_launch": true,
+    "free_disk_bytes_minimum": 1000000000
+  },
+  "recovery": {
+    "unit": "completed_validated_trajectory",
+    "preserve_incomplete_attempts": true,
+    "verify_orphan_completion_records": true,
+    "stop_on_quality_failure": true,
+    "stop_on_integrity_or_source_mismatch": true,
+    "continue_on_analytic_prediction_deviation": true,
+    "automatic_failure_retry": false
+  },
+  "queue_order": ["B0", "B1", "B2", "B3", "B4", "B5", "B6", "B7", "B8"],
+  "batches": [
+    {
+      "id": "B0",
+      "kind": "preflight",
+      "name_zh": "启动检查和冻结",
+      "depends_on": [],
+      "existing_regression_tests": 35,
+      "basic_conditions": 19,
+      "additional_batch_tests_required": true
+    },
+    {
+      "id": "B1",
+      "kind": "computation",
+      "name_zh": "单事件传播",
+      "group_filter": {"experiment": "E0.1"},
+      "depends_on": ["B0"],
+      "groups": 24,
+      "branch_records": 48,
+      "required_unique_trajectories": 48,
+      "new_executions": 48,
+      "reused_unique_trajectories": 0
+    },
+    {
+      "id": "B2",
+      "kind": "computation",
+      "name_zh": "静息起点时间组合",
+      "group_filter": {"experiment": "E0.2", "history": "R"},
+      "depends_on": ["B1"],
+      "groups": 20,
+      "branch_records": 80,
+      "required_unique_trajectories": 48,
+      "new_executions": 40,
+      "reused_unique_trajectories": 8
+    },
+    {
+      "id": "B3",
+      "kind": "computation",
+      "name_zh": "抑制历史时间组合",
+      "group_filter": {"experiment": "E0.2", "history": "P"},
+      "depends_on": ["B1"],
+      "groups": 20,
+      "branch_records": 80,
+      "required_unique_trajectories": 48,
+      "new_executions": 40,
+      "reused_unique_trajectories": 8
+    },
+    {
+      "id": "B4",
+      "kind": "computation",
+      "name_zh": "空间组合",
+      "group_filter": {"experiment": "E0.3"},
+      "depends_on": ["B1"],
+      "groups": 8,
+      "branch_records": 32,
+      "required_unique_trajectories": 32,
+      "new_executions": 24,
+      "reused_unique_trajectories": 8
+    },
+    {
+      "id": "B5",
+      "kind": "computation",
+      "name_zh": "相位1时空顺序",
+      "group_filter": {"experiment": "E0.4", "phase": 1},
+      "depends_on": ["B1"],
+      "groups": 22,
+      "branch_records": 88,
+      "required_unique_trajectories": 48,
+      "new_executions": 44,
+      "reused_unique_trajectories": 4
+    },
+    {
+      "id": "B6",
+      "kind": "computation",
+      "name_zh": "相位18时空顺序",
+      "group_filter": {"experiment": "E0.4", "phase": 18},
+      "depends_on": ["B1"],
+      "groups": 22,
+      "branch_records": 88,
+      "required_unique_trajectories": 48,
+      "new_executions": 44,
+      "reused_unique_trajectories": 4
+    },
+    {
+      "id": "B7",
+      "kind": "computation",
+      "name_zh": "循环和结构操作",
+      "group_filter": {"experiment": "E0.loop"},
+      "depends_on": ["B1"],
+      "groups": 20,
+      "branch_records": 40,
+      "required_unique_trajectories": 40,
+      "new_executions": 32,
+      "reused_unique_trajectories": 8
+    },
+    {
+      "id": "B8",
+      "kind": "final_analysis",
+      "name_zh": "全清单审计与中文总报告",
+      "depends_on": ["B1", "B2", "B3", "B4", "B5", "B6", "B7"],
+      "required_groups": 136,
+      "required_branch_records": 456,
+      "required_unique_executions": 272
+    }
+  ]
+}

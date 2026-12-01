@@ -1,0 +1,8 @@
+{
+  "created_at_utc": "2026-10-23T06:49:04.399886+00:00",
+  "artifacts_sha256": {
+    "snn_mechanism_study/protocols/E3_M1_output_tolerance_v1_20261023.json": "aba714c93aecfe9ee662b5e7c7714598e24cc6d11c4ecaaa5ab6f6e89c5ed662",
+    "snn_mechanism_study/protocols/E3_M1_output_tolerance_v1_20261023.md": "95f6388485345a7e4835b61bb6c930c98195be6cfd903ca8854435b93aa2478b",
+    "snn_mechanism_study/protocols/E3_M1_directed_tolerance_draft_20261023.md": "3e7b678383a4deea09963b5a584761996e1193046c7c7bbdb78f907f497a2236"
+  }
+}
